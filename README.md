@@ -1,15 +1,23 @@
-# 💫 About Me:
-Backend developer proficient in Python.<br>Experienced with async frameworks (aiogram, FastAPI).<br>SQLAlchemy for database design, API development, Telegram bots.<br><br>DevOps tools: Docker, Ubuntu/Linux, Git workflows.<br>VPN/proxy services, networking, system administration.<br>Full-stack: JavaScript, HTML/CSS, SQL.<br><br>Cybersecurity concepts.<br>Learning on HTB, THM, Portswigger
+# Евгений Бердюгин
 
+<img align="right" width="100" src="./assets/computer.png" alt="">
 
-# 💻 Tech Stack:
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=secgenix&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=secgenix&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=secgenix&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Full-stack разработчик** · Python и TypeScript
 
----
-[![](https://visitcount.itsvg.in/api?id=secgenix&icon=0&color=0)](https://visitcount.itsvg.in)
+Делаю системы бронирования, CRM и ИИ-сервисы. Отвечаю за архитектуру, интерфейс и деплой.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[ebdev.ru](https://ebdev.ru/) · [Написать в Telegram](https://t.me/berdanckin) · [English](./README.en.md)
+
+## Избранные проекты
+
+**[Quiz Funnel Runner](https://github.com/secgenix/quiz-funnel-runner-remake)** · Python, Playwright · [Отчёт](https://ebdev.ru/cases/qfr/)<br>
+Ручной разбор одного квиза занимал у маркетологов около часа. Мой скрипт за **4 мин 14 с** прошёл **191 шаг в пяти квизах** и собрал цены и скриншоты в один отчёт.
+
+**[RentwBike](https://ebdev.ru/cases/rentwbike/)** · Next.js, PostgreSQL · [Код расчёта](https://github.com/secgenix/rental-pricing)<br>
+Связал сайт проката с CRM. Система показывает свободные велосипеды, считает стоимость и залог. Менеджер оформляет выдачу **за минуту**.
+
+**[Lidovod](https://ebdev.ru/cases/lidovod/)** · FastAPI, Redis, PostgreSQL<br>
+Разработал сервис поиска клиентов для веб-студий. В тесте по четырём отраслям **79%** проверенных компаний из топ-20 соответствовали критериям студии.
+
+**[GradeAI](https://ebdev.ru/cases/gradeai/)** · SvelteKit, FastAPI, Yandex Cloud<br>
+На базе Open WebUI собрал корпоративный чат с несколькими ИИ-моделями. Настроил доступ по ролям, учёт расходов по отделам и ежемесячное выставление счетов по числу активных пользователей.
