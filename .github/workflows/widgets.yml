@@ -1,0 +1,43 @@
+name: Refresh profile widgets
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - scripts/widgets.py
+      - .github/workflows/widgets.yml
+
+permissions:
+  contents: write
+
+concurrency: profile-widgets
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: widgets
+          path: cards
+      - name: Render activity and language charts
+        run: python3 scripts/widgets.py cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+      - name: Publish changed images
+        working-directory: cards
+        run: |
+          git add -- github.svg github-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile charts"
+          git push origin HEAD:widgets

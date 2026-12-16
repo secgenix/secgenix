@@ -1,23 +1,24 @@
-# Евгений Бердюгин
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img width="100%" src="./assets/header.svg" alt="secgenix — Full-stack разработчик">
+</picture>
 
-<img align="right" width="100" src="./assets/computer.png" alt="">
+<p align="center">
+  <strong>Привет, я Евгений!</strong> Пишу асинхронные API и Telegram-ботов на Python, интерфейсы — на TypeScript.<br><a href="https://github.com/secgenix/quiz-funnel-runner-remake">Автоматизирую работу в браузере</a> с Playwright и настраиваю CI/CD в GitHub Actions.
+</p>
 
-**Full-stack разработчик** · Python и TypeScript
+<p align="center">
+  <a href="https://ebdev.ru/">ebdev.ru</a> &nbsp;·&nbsp;
+  <a href="https://t.me/berdanckin">Telegram</a> &nbsp;·&nbsp;
+  <a href="./README.en.md">English</a>
+</p>
 
-Делаю системы бронирования, CRM и ИИ-сервисы. Отвечаю за архитектуру, интерфейс и деплой.
+<picture>
+  <source media="(max-width: 960px)" srcset="./assets/stack-mobile.svg">
+  <img width="100%" src="./assets/stack.svg" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Nginx, TypeScript, React, Next.js, Svelte, Git, GitHub Actions">
+</picture>
 
-[ebdev.ru](https://ebdev.ru/) · [Написать в Telegram](https://t.me/berdanckin) · [English](./README.en.md)
-
-## Избранные проекты
-
-**[Quiz Funnel Runner](https://github.com/secgenix/quiz-funnel-runner-remake)** · Python, Playwright · [Отчёт](https://ebdev.ru/cases/qfr/)<br>
-Ручной разбор одного квиза занимал у маркетологов около часа. Мой скрипт за **4 мин 14 с** прошёл **191 шаг в пяти квизах** и собрал цены и скриншоты в один отчёт.
-
-**[RentwBike](https://ebdev.ru/cases/rentwbike/)** · Next.js, PostgreSQL · [Код расчёта](https://github.com/secgenix/rental-pricing)<br>
-Связал сайт проката с CRM. Система показывает свободные велосипеды, считает стоимость и залог. Менеджер оформляет выдачу **за минуту**.
-
-**[Lidovod](https://ebdev.ru/cases/lidovod/)** · FastAPI, Redis, PostgreSQL<br>
-Разработал сервис поиска клиентов для веб-студий. В тесте по четырём отраслям **79%** проверенных компаний из топ-20 соответствовали критериям студии.
-
-**[GradeAI](https://ebdev.ru/cases/gradeai/)** · SvelteKit, FastAPI, Yandex Cloud<br>
-На базе Open WebUI собрал корпоративный чат с несколькими ИИ-моделями. Настроил доступ по ролям, учёт расходов по отделам и ежемесячное выставление счетов по числу активных пользователей.
+<picture>
+  <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/secgenix/secgenix/widgets/github-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/secgenix/secgenix/widgets/github.svg" alt="Активность на GitHub за год и основные языки открытых репозиториев">
+</picture>
