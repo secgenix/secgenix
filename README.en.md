@@ -4,7 +4,9 @@
 </picture>
 
 <p align="center">
-  <strong>Hi, I’m Eugene!</strong> I build async APIs and Telegram bots in Python and web interfaces in TypeScript.<br>I <a href="https://github.com/secgenix/quiz-funnel-runner-remake">automate browser workflows</a> with Playwright and set up CI/CD with GitHub Actions.
+  <strong>I integrate AI into business workflows and build web apps from architecture to launch.</strong><br>
+  At IMIKO, I automated ad funnel analysis. At <a href="https://gradeai.ebdev.ru/">GradeAI</a>, I added document Q&amp;A to the AI chat.<br>
+  I’m currently working on <a href="https://vozduhio.ru/">vozduhio.ru</a>, a cabin resort website with online booking.
 </p>
 
 <p align="center">
