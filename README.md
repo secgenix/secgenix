@@ -1,7 +1,9 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
-  <img width="100%" src="./assets/header.svg" alt="secgenix — Full-stack разработчик">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+    <img width="100%" src="./assets/header.svg" alt="secgenix — Full-stack разработчик">
+  </picture>
+</p>
 
 <p align="center">
   <strong>Внедряю ИИ и разрабатываю веб-сервисы от архитектуры до запуска.</strong><br>

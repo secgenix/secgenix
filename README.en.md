@@ -1,7 +1,9 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
-  <img width="100%" src="./assets/header.svg" alt="secgenix — Full-stack developer">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/header-en-mobile.svg">
+    <img width="100%" src="./assets/header-en.svg" alt="secgenix — Full-stack developer">
+  </picture>
+</p>
 
 <p align="center">
   <strong>I integrate AI into business workflows and build web apps from architecture to launch.</strong><br>
