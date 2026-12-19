@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="136" viewBox="0 0 352 136"
+ font-family="Segoe UI, Arial, sans-serif" font-size="16" lang="en">
+<title>1,900 contributions over the past year, grouped by week</title>
+<style>
+  text { fill: #59636e }
+  .total { fill: #1f2328; font-family: Consolas, monospace; font-variant-numeric: tabular-nums }
+  path { stroke: #087f76 }
+  .empty { stroke: #d1d9e0 }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #a6b0bb }
+    .total { fill: #e6edf3 }
+    path { stroke: #6eeee2 }
+    .empty { stroke: #3d4752 }
+  }
+</style>
+<text class="total" x="0" y="32" font-size="32">1,900</text>
+<text x="352" y="28" text-anchor="end">Yearly contributions</text>
+<g stroke-width="4.64" stroke-dasharray="4 2" shape-rendering="crispEdges">
+<path class="empty" d="M3.32 108v-2"/>
+<path d="M9.96 108v-2"/>
+<path class="empty" d="M16.60 108v-2"/>
+<path class="empty" d="M23.25 108v-2"/>
+<path class="empty" d="M29.89 108v-2"/>
+<path d="M36.53 108v-4"/>
+<path d="M43.17 108v-2"/>
+<path d="M49.81 108v-2"/>
+<path d="M56.45 108v-3"/>
+<path d="M63.09 108v-2"/>
+<path d="M69.74 108v-3"/>
+<path d="M76.38 108v-9"/>
+<path d="M83.02 108v-2"/>
+<path d="M89.66 108v-2"/>
+<path d="M96.30 108v-3"/>
+<path d="M102.94 108v-2"/>
+<path class="empty" d="M109.58 108v-2"/>
+<path class="empty" d="M116.23 108v-2"/>
+<path d="M122.87 108v-2"/>
+<path d="M129.51 108v-5"/>
+<path d="M136.15 108v-6"/>
+<path d="M142.79 108v-5"/>
+<path d="M149.43 108v-46"/>
+<path d="M156.08 108v-27"/>
+<path d="M162.72 108v-28"/>
+<path d="M169.36 108v-29"/>
+<path d="M176.00 108v-27"/>
+<path d="M182.64 108v-19"/>
+<path d="M189.28 108v-9"/>
+<path d="M195.92 108v-60"/>
+<path d="M202.57 108v-40"/>
+<path d="M209.21 108v-18"/>
+<path d="M215.85 108v-18"/>
+<path d="M222.49 108v-34"/>
+<path d="M229.13 108v-9"/>
+<path d="M235.77 108v-26"/>
+<path d="M242.42 108v-2"/>
+<path d="M249.06 108v-3"/>
+<path class="empty" d="M255.70 108v-2"/>
+<path class="empty" d="M262.34 108v-2"/>
+<path class="empty" d="M268.98 108v-2"/>
+<path d="M275.62 108v-5"/>
+<path d="M282.26 108v-4"/>
+<path d="M288.91 108v-5"/>
+<path d="M295.55 108v-2"/>
+<path d="M302.19 108v-5"/>
+<path d="M308.83 108v-2"/>
+<path d="M315.47 108v-17"/>
+<path d="M322.11 108v-12"/>
+<path d="M328.75 108v-8"/>
+<path d="M335.40 108v-4"/>
+<path d="M342.04 108v-4"/>
+<path d="M348.68 108v-8"/>
+</g>
+<g font-size="16">
+<text x="0" y="128" text-anchor="start">Dec 2025</text>
+<text x="176" y="128" text-anchor="middle">Jun</text>
+<text x="352" y="128" text-anchor="end">Dec 2026</text>
+</g>
+</svg>
