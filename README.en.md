@@ -15,12 +15,16 @@
   <a href="./README.md">Русский</a>
 </p>
 
-<picture>
-  <source media="(max-width: 960px)" srcset="./assets/stack-mobile.svg">
-  <img width="100%" src="./assets/stack.svg" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Nginx, TypeScript, React, Next.js, Svelte, Git, GitHub Actions">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 960px)" srcset="./assets/stack-mobile.svg">
+    <img src="./assets/stack.svg" alt="Python, FastAPI, PostgreSQL, TypeScript, React, Docker">
+  </picture>
+</p>
 
-<picture>
-  <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/secgenix/secgenix/widgets/github-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/secgenix/secgenix/widgets/github.svg" alt="GitHub activity over the past year and primary languages of public repositories">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/secgenix/secgenix/widgets/github-en-mobile.svg">
+    <img src="https://raw.githubusercontent.com/secgenix/secgenix/widgets/github-en.svg" alt="Weekly GitHub contributions over the past year">
+  </picture>
+</p>
