@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/header-ru-mobile.svg">
-    <img width="100%" src="./assets/header-ru.svg" alt="secgenix — Full-stack разработчик">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-ru-dark.svg">
+    <img width="100%" src="./assets/header-ru-light.svg" alt="secgenix — Full-stack разработчик">
   </picture>
 </p>
 
