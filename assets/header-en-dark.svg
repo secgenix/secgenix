@@ -36,9 +36,9 @@
   </defs>
 
   <g class="wide" transform="translate(0 8)">
-    <use xlink:href="#code" transform="translate(80 49) scale(.9)"/>
-    <text x="116" y="64" font-size="18">Full-stack developer</text>
-    <use xlink:href="#name" transform="translate(76.6 152) scale(.096 -.096)"/>
+    <use xlink:href="#code" transform="translate(40 49) scale(.9)"/>
+    <text x="76" y="64" font-size="18">Full-stack developer</text>
+    <use xlink:href="#name" transform="translate(36.64 152) scale(.096 -.096)"/>
     <use xlink:href="#computer" transform="translate(516 11) scale(1.28)"/>
     <use xlink:href="#spark" transform="translate(508 52) scale(2)" class="accent"/>
     <use xlink:href="#spark" transform="translate(540 96)" class="star"/>
