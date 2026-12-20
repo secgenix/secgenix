@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="848" height="240" viewBox="0 0 848 240" role="img" aria-labelledby="title" lang="ru">
+     width="808" height="240" viewBox="40 0 808 240" role="img" aria-labelledby="title" lang="ru">
   <title id="title">secgenix — Full-stack разработчик</title>
   <style>
     svg { fill: #1f2328 }
@@ -45,7 +45,7 @@
     <use xlink:href="#spark" transform="translate(756 32) scale(1.5)" class="star"/>
     <use xlink:href="#spark" transform="translate(776 92)" class="accent"/>
   </g>
-  <g class="compact" transform="scale(2.35556)">
+  <g class="compact" transform="translate(49 0) scale(2.24)">
     <use xlink:href="#code" transform="translate(12 14) scale(.66)"/>
     <text x="36" y="26" font-size="16.5" textLength="166" lengthAdjust="spacingAndGlyphs">Full-stack разработчик</text>
     <use xlink:href="#name" transform="translate(10.5 77) scale(.046 -.046)"/>
