@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="352" height="136" viewBox="0 0 352 136"
  font-family="Segoe UI, Arial, sans-serif" font-size="16" lang="ru">
-<title>Вклад за год по неделям, всего 1 907</title>
+<title>Вклад за год по неделям, всего 1 918</title>
 <style>
   text { fill: #59636e }
   .total { fill: #1f2328; font-family: Consolas, monospace; font-variant-numeric: tabular-nums }
@@ -13,7 +13,7 @@
     .empty { stroke: #3d4752 }
   }
 </style>
-<text class="total" x="0" y="32" font-size="32">1 907</text>
+<text class="total" x="0" y="32" font-size="32">1 918</text>
 <text x="352" y="28" text-anchor="end">Активность за год</text>
 <g stroke-width="4.64" stroke-dasharray="4 2" shape-rendering="crispEdges">
 <path d="M3.32 108v-2"/>
@@ -68,7 +68,7 @@
 <path d="M328.75 108v-4"/>
 <path d="M335.40 108v-4"/>
 <path d="M342.04 108v-9"/>
-<path d="M348.68 108v-2"/>
+<path d="M348.68 108v-4"/>
 </g>
 <g font-size="16">
 <text x="0" y="128" text-anchor="start">дек 2025</text>
